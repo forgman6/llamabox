@@ -21,6 +21,8 @@ let
       flash-attn = on
       ubatch-size = 512
       batch-size = 1024
+      load-mode = mmap
+      fit-target = 1024
 
       ; Tool calling and the web UI's MCP proxy
       jinja = true
@@ -39,7 +41,6 @@ let
       model = /var/lib/llms/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf
       ple = /var/lib/llms/Qwen4-35B-A3B-UD-IQ2_XXS-00002-of-00002.gguf
       ctx-size = 122880
-      load-mode = mmap
       temp = 1.0
       top-p = 0.95
       top-k = 20

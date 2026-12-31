@@ -39,7 +39,6 @@ in
       enable = true; # opens port 22 in the firewall by default
       settings = {
         PasswordAuthentication = true;
-        KbdInteractiveAuthentication = true;
         PermitRootLogin = "yes";
       };
     };

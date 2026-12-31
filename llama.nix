@@ -20,7 +20,6 @@ let
       cache-type-v = q8_0
       flash-attn = on
       load-mode = mmap
-      fit-target = 2048
 
       ; Tool calling and the web UI's MCP proxy
       jinja = true

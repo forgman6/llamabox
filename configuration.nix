@@ -18,6 +18,10 @@
     };
     optimise.automatic = true;
   };
+  services.journald.extraConfig = ''
+    SystemMaxUse 32M
+    RuntimeMaxUse=16M
+  '';
 
   boot.loader = {
     systemd-boot = {

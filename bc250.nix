@@ -20,8 +20,8 @@
   # Enabled CUs, one hex mask per shader engine/array (SE0.SH0, SE0.SH1, SE1.SH0, SE1.SH1).
   services.bc250-cu-live-manager.masks = [
     "0x1f"
-    "0x1f"
-    "0x1f"
+    "0x1b"
+    "0x1b"
     "0x1f"
   ];
   
@@ -30,7 +30,7 @@
     gpu-usage.fix-freq = true;
     frequency-range = {
       min = 500;
-      max = 2000; # worth increasing for model speed.
+      max = 2150; # worth increasing for model speed.
     };
     safe-points = [
       { frequency = 500;  voltage = 700; }

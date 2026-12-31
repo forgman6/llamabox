@@ -13,7 +13,7 @@
       cpuOverclock.enable = false; # little gain for lot of power.
       cuLiveManager.enable = true;
 
-      vramSplit = 512; # MB, static UMA carve-out (written to CMOS)
+      vramSplit = 256; # MB, static UMA carve-out (written to CMOS)
     };
   };
 

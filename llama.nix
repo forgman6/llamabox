@@ -22,7 +22,6 @@ let
       ubatch-size = 512
       batch-size = 1024
       load-mode = mmap
-      fit-target = 1024
 
       ; Tool calling and the web UI's MCP proxy
       jinja = true

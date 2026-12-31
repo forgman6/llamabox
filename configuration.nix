@@ -18,10 +18,11 @@
     };
     optimise.automatic = true;
   };
-  services.journald.extraConfig = ''
-    SystemMaxUse 32M
-    RuntimeMaxUse=16M
-  '';
+  services.journald.settings.Journal = {
+    Storage = "volatile";
+    RuntimeMaxUse = "8M";
+    RuntimeMaxFileSize = "1M";
+  };
 
   boot.loader = {
     systemd-boot = {

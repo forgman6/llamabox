@@ -71,7 +71,6 @@ in
     wants = [ addressesUnit ];
     serviceConfig.CacheDirectory = "llama-cpp";
     environment = {
-      GGML_VK_FORCE_MAX_ALLOCATION_SIZE = "2000000000";
       XDG_CACHE_HOME = "/var/cache/llama-cpp";
       MESA_SHADER_CACHE_DIR = "/var/cache/llama-cpp";
     };

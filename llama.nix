@@ -19,8 +19,6 @@ let
       cache-type-k = q8_0
       cache-type-v = q8_0
       flash-attn = on
-      ubatch-size = 512
-      batch-size = 1024
       load-mode = mmap
       fit-target = 2048
 

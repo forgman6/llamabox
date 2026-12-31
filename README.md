@@ -38,7 +38,7 @@ client (192.168.50.2) ──Ethernet──> llamabox (192.168.50.1)
 - **NixOS:** download and flash [NixOS](https://nixos.org/download/) to a
   USB stick, then set up a headless [NixOS server](https://nixos.wiki/wiki/NixOS_Installation_Guide).
   When partitioning storage, add a swap partition, models offload chats into it, and it decreases prompt processing, for agent mode.
-- **Models** go in `/var/lib/llms/` (for now).
+- **Models** go in `/var/lib/llms/` (for now they must be manually downloaded).
 - **Compute units:** the default configuration uses 40 functional compute
   units. To change this, edit the CU mask in `bc250.nix` manually. Check the
   [40-CU unlock guide](https://elektricm.github.io/amd-bc250-docs/system/40cu-unlock)
@@ -152,7 +152,7 @@ sudo nmcli con up "Wired connection 1"
 
 ### Then talk to it
 
-- Web UI / API: <http://192.168.50.1:8080>
-- OpenAI-compatible endpoint: `http://192.168.50.1:8080/v1/chat/completions`
+- Web UI / API: `http://192.168.50.1:8080`
+- OpenAI-compatible endpoint: `http://192.168.50.1:8080/v1/`
 - SSH: `ssh root@192.168.50.1`
 

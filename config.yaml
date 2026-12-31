@@ -1,0 +1,46 @@
+#continue vsc extension sample config for client
+name: Local Config
+version: 1.0.0
+schema: v1
+
+models:
+  - name: Qwen4 35B-A3B UD-IQ2_XXS
+    apiBase: http://192.168.50.1:8080/v1
+    provider: openai
+    model: qwen4-ud-iq2-xxs
+    roles:
+      - chat
+      - edit
+      - apply
+      - summarize
+      - rerank
+    capabilities:
+      - tool_use
+    contextLength: 122880
+    defaultCompletionOptions:
+      maxTokens: 92880
+
+  - name: Muse-Glimmer-1.5-30B-UD-IQ3_M
+    model: muse-glimmer-1.5-30b-UD-iq3_m
+    apiBase: http://192.168.50.1:8080/v1
+    provider: openai
+    roles:
+      - chat
+      - edit
+      - apply
+      - summarize
+      - rerank
+      - embed
+    capabilities:
+      - tool_use
+    contextLength: 131072
+    defaultCompletionOptions:
+      maxTokens: 101072
+
+context:
+  - provider: diff
+    params:
+      includeUnstaged: false
+  - provider: terminal
+
+

@@ -38,6 +38,7 @@ let
       model = /var/lib/llms/Muse-Glimmer-1.5-30B-UD-IQ3_XXS.gguf
       spec-draft-model = /var/lib/llms/dflash-MG15-D7-fastmmq-Q2K.gguf
       spec-type = draft-dflash2
+      spec-draft-n-max 4
       n-gpu-layers-draft = 99 
       ctx-size = 131072
       temp = 1.0

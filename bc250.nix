@@ -14,7 +14,7 @@
       cuLiveManager.enable = true;
 
       vramSplit = 256;
-      vramDynamicSplit = 14000;
+      vramDynamicSplit = 15616;
     };
   };
 

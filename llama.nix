@@ -34,18 +34,6 @@ let
       top-p = 0.95
       top-k = 64
 
-      [muse-glimmer-1.5-30b-UD-iq3_xxs]
-      model = /var/lib/llms/Muse-Glimmer-1.5-30B-UD-IQ3_XXS.gguf
-      spec-draft-model = /var/lib/llms/dflash-MG15-D7-fastmmq-Q2K.gguf
-      spec-type = draft-dflash2
-      spec-draft-n-max = 4
-      n-gpu-layers-draft = 99 
-      ctx-size = 131072
-      temp = 1.0
-      top-p = 0.95
-      top-k = 64
-      load-on-startup = true
-
       [qwen4-ud-iq2-xxs]
       model = /var/lib/llms/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf
       ple = /var/lib/llms/Qwen4-35B-A3B-UD-IQ2_XXS-00002-of-00002.gguf

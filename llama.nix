@@ -42,6 +42,24 @@ let
       top-p = 0.95
       top-k = 20
       min-p = 0.01
+    
+      [qwen4-ud-iq2-xs]
+      model = /var/lib/llms/Qwen4-35B-A3B-UD-IQ2_XS-00001-of-00002.gguf
+      ple = /var/lib/llms/Qwen4-35B-A3B-UD-IQ2_XS-00002-of-00002.gguf
+      ctx-size = 122880
+      temp = 1.0
+      top-p = 0.95
+      top-k = 20
+      min-p = 0.01
+
+      [Qwen4-35B-A3B-Ora-2.6bpw]
+      model = /var/lib/llms/Qwen4-35B-A3B-Ora-2.6bpw-00001-of-00002.gguf
+      ple = /var/lib/llms/Qwen4-35B-A3B-Ora-2.6bpw-00002-of-00002.gguf
+      ctx-size = 122880
+      temp = 1.0
+      top-p = 0.95
+      top-k = 20
+      min-p = 0.01
     '';
   };
 in

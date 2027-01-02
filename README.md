@@ -38,7 +38,8 @@ client (192.168.50.2) ──Ethernet──> llamabox (192.168.50.1)
 - **NixOS:** download and flash [NixOS](https://nixos.org/download/) to a
   USB stick, then set up a headless [NixOS server](https://nixos.wiki/wiki/NixOS_Installation_Guide).
   When partitioning storage, add a swap partition, models offload chats into it, and it decreases prompt processing, for agent mode.
-- **Models** go in `/var/lib/llms/` (for now they must be manually downloaded).
+- **Models** go in `/var/lib/llms/`. The `llms.nix` module ships `llms-sync`,
+  which downloads/updates them from Hugging Face (see below).
 - **Compute units:** the default configuration uses 40 functional compute
   units. To change this, edit the CU mask in `bc250.nix` manually. Check the
   [40-CU unlock guide](https://elektricm.github.io/amd-bc250-docs/system/40cu-unlock)
@@ -90,6 +91,8 @@ Muse-Glimmer will evict it.
 | `configuration.nix` | Host basics: hostname, bootloader, GC/optimise, packages |
 | `network.nix` | Direct-link static IP, unmanaged NIC, SSH |
 | `llama.nix` | llama.cpp (Vulkan build) with the model presets, plus the llama-server firewall rule |
+| `llms.nix` | `llms-sync` package + weekly timer: downloads/updates the models in `/var/lib/llms/` from Hugging Face |
+| `llms-sync.sh` | the sync script itself (checked against the Hugging Face API, sha256-verified downloads) |
 | `bc250.nix` | Hardware config for the BC250 board: amdgpu, CU masks, governor/overclocking |
 
 The direct link's interface and address are exposed as the `local.directLink`

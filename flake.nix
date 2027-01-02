@@ -21,7 +21,6 @@
           ./bc250.nix # board / GPU tuning
           ./network.nix # direct link + SSH + firewall
           ./llama.nix # llama-server
-          ./llms.nix # model downloads from Hugging Face
         ];
       };
  
